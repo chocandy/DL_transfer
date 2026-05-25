@@ -23,7 +23,7 @@ def main():
     parser.add_argument("--address", type=str, default="0.0.0.0")
     parser.add_argument("--port", type=int, default=3034)
     parser.add_argument("--mtu", type=int, default=1500)
-    parser.add_argument("--dir", type=str, default="files")
+    parser.add_argument("--dir", type=str, default=".")
     args = parser.parse_args()
 
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
